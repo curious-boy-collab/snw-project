@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif, sans-serif;
+    
+    color: #333;
+  }
+
+  header {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 10px ;
+
+    
+  }
+  a{
+    text-decoration:none;color: #ff9900;
+  }
+  ul{
+    display:flex;justify-content: space-evenly;
+  }
+  a:hover{
+    color: blue;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 40px;
+  }
+  h1:hover{
+    color: rgba(191, 255, 0, 0.855);
+  }
+  .visit {
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeIn 1.5s ease;
+  }
+
+  .visit h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .visit p {
+    color:black;
+    margin-bottom: 25px;
+  }
+
+  .main {
+    background-color: rgba(255, 0, 0, 0.927);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 15px;transition: background-color 0.3s, transform 0.3s;
+    animation: bounce 2s infinite;
+  }
+
+  .main:hover {
+    background-color: #ff9900;
+    color:black;
+  }
+
+  .tips {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .tip {
+    background: rgb(255, 255, 255);
+    width: 260px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow:  1px 5px rgba(0, 0, 0, 0.158);
+    transition: transform 0.3;
+  }
+
+  .tip:hover {
+    transform: translateY(-5px);
+  }
+
+  footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(10px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+  input{
+    width: 200px;
+  }
+  body{
+    background-image: url("images/project\ .png");
+  }
